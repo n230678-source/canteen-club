@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Campus Canteen</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>Campus Canteen</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#variables">Variables</a>
+        <a href="#functions">Functions</a>
+        <a href="#events">Events</a>
+        <a href="#triggers">Triggers</a>
+        <a href="#popups">Popups</a>
+        <a href="#menu">Food Menu</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+
+<section id="home">
+    <h2>Welcome to Campus Canteen</h2>
+    <p>Learn JavaScript with a simple food ordering website.</p>
+    <button onclick="welcome()">Welcome</button>
+</section>
+
+<!-- VARIABLES -->
+
+<section id="variables">
+    <h2>JavaScript Variables and Scope</h2>
+
+    <p>
+        Variables are used to store information.
+        JavaScript has var, let and const.
+    </p>
+
+    <button id="variableBtn">Explore Variables</button>
+
+    <p id="variableResult"></p>
+</section>
+
+<!-- FUNCTIONS -->
+
+<section id="functions">
+    <h2>JavaScript Functions</h2>
+
+    <p>Functions are reusable blocks of code.</p>
+
+    <button id="functionBtn">Function Declaration</button>
+    <button id="expressionBtn">Function Expression</button>
+    <button id="arrowBtn">Arrow Function</button>
+    <button id="anonymousBtn">Anonymous Function</button>
+    <button id="iifeBtn">IIFE Function</button>
+
+    <p id="functionResult"></p>
+</section>
+
+<!-- EVENTS -->
+
+<section id="events">
+    <h2>JavaScript Events</h2>
+
+    <h3>Mouse Event</h3>
+    <button id="mouseBtn">Click or Double Click Me</button>
+
+    <h3>Keyboard Event</h3>
+    <input type="text" id="keyInput"
+           placeholder="Press any key">
+
+    <h3>Form Event</h3>
+    <form id="demoForm">
+        <input type="text" id="studentName"
+               placeholder="Enter your name" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="eventResult"></p>
+</section>
+
+<!-- EVENT TRIGGERS -->
+
+<section id="triggers">
+    <h2>JavaScript Event Triggers</h2>
+
+    <button onclick="inlineMessage()">Inline Event</button>
+
+    <button id="propertyBtn">DOM Event Property</button>
+
+    <button id="listenerBtn">Event Listener</button>
+
+    <button id="removeBtn">Remove Listener</button>
+
+    <button id="autoBtn">Auto Add Food</button>
+
+    <button id="customBtn">Custom Event</button>
+
+    <p id="triggerResult"></p>
+</section>
+
+<!-- POPUP BOXES -->
+
+<section id="popups">
+    <h2>JavaScript Popup Boxes</h2>
+
+    <button id="alertBtn">Alert Box</button>
+    <button id="confirmBtn">Confirm Box</button>
+    <button id="promptBtn">Prompt Box</button>
+
+    <p id="popupResult"></p>
+</section>
+
+<!-- FOOD MENU -->
+
+<section id="menu">
+    <h2>Our Food Menu</h2>
+
+    <input type="text" id="search"
+           placeholder="Search food">
+
+    <div id="foodItems"></div>
+
+    <h2>Shopping Cart</h2>
+
+    <div id="cart">
+        <p>No items added yet.</p>
+    </div>
+
+    <h3>Bill Details</h3>
+
+    <p>Subtotal: ₹<span id="subtotal">0</span></p>
+
+    <p>Discount: ₹<span id="discount">0</span></p>
+
+    <p>GST (5%): ₹<span id="gst">0</span></p>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <button id="discountBtn">Apply 10% Discount</button>
+
+    <br><br>
+
+    <button id="orderBtn">Place Order</button>
+</section>
+
+<footer>
+    <p>© 2026 Campus Canteen | JavaScript Lab Task 03</p>
+</footer>
+
+</body>
+</html>
