@@ -1,15 +1,19 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    background-color: #fffaf0;
     color: #333;
 }
 
 header {
-    background-color: #234b36;
+    background-color: #8b4513;
     color: white;
-    padding: 20px;
     text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 5px;
 }
 
 nav {
@@ -19,7 +23,8 @@ nav {
 nav a {
     color: white;
     text-decoration: none;
-    margin: 10px;
+    margin: 15px;
+    font-weight: bold;
 }
 
 nav a:hover {
@@ -27,82 +32,8 @@ nav a:hover {
 }
 
 section {
-    background-color: white;
-    margin: 25px auto;
-    padding: 25px;
-    width: 85%;
-    border-radius: 10px;
-}
-
-h2 {
-    color: #234b36;
-}
-
-button {
-    background-color: #315f43;
-    color: white;
-    border: none;
-    padding: 10px 18px;
-    margin: 6px;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #183b27;
-}
-
-input {
-    padding: 10px;
-    margin: 8px;
-    border: 1px solid #aaa;
-    border-radius: 5px;
-}
-
-#foodItems {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-}
-
-.food {
-    background-color: #edf2e9;
-    padding: 15px;
-    border-radius: 8px;
+    padding: 30px;
     text-align: center;
-}
-
-#cart {
-    background-color: #f0f0f0;
-    padding: 15px;
-    margin-top: 15px;
-    border-radius: 8px;
-}
-
-#cart p {
-    margin: 10px;
-}
-
-footer {
-    background-color: #234b36;
-    color: white;
-    text-align: center;
-    padding: 15px;
-}
-
-@media (max-width: 700px) {
-    nav a {
-        display: inline-block;
-        margin: 6px;
-    }
-
-    #foodItems {
-        grid-template-columns: 1fr;
-    }
-
-    section {
-        width: 88%;
-    }
 }
 
 /* Home section */
@@ -110,17 +41,17 @@ footer {
 #home {
     position: relative;
     overflow: hidden;
-    background: #14243b;
-    color: white;
-    text-align: center;
-    padding: 60px 20px;
-    min-height: 250px;
+    background-color: #ffe4b5;
+    padding: 65px 20px;
+    min-height: 200px;
 }
 
 #particles-js {
     position: absolute;
-    inset: 0;
-    z-index: 0;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
 }
 
 .home-content {
@@ -128,31 +59,142 @@ footer {
     z-index: 1;
 }
 
-#typingText {
-    color: #35d6d0;
-    min-height: 35px;
+#home h2 {
+    font-size: 32px;
+    color: #8b4513;
 }
 
-/* Food cards */
+#home p {
+    font-size: 18px;
+}
 
-#foodItems {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+#typed-text {
+    color: #a0522d;
+    font-weight: bold;
+}
+
+.typed-cursor {
+    color: #8b4513;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: #8b4513;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+/* Food menu */
+
+#search {
+    width: 70%;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
-#foodItems > * {
-    background: white;
-    color: #222;
-    border-radius: 12px;
-    padding: 20px;
-    margin: 10px;
-    box-shadow: 0 4px 10px #999;
-    transition: transform 0.3s;
+.food {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+    transform-style: preserve-3d;
+    transition: box-shadow 0.3s;
+}
+
+.food:hover {
+    box-shadow: 0 8px 20px #b9a18d;
+}
+
+.food img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    transform: translateZ(15px);
+}
+
+.food h3 {
+    color: #8b4513;
+    transform: translateZ(10px);
+}
+
+.food p {
+    transform: translateZ(10px);
+}
+
+button {
+    background-color: #a0522d;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 5px;
     cursor: pointer;
 }
 
-#foodItems > *:hover {
-    box-shadow: 0 8px 20px #888;
+button:hover {
+    background-color: #663300;
+}
+
+/* Shopping cart */
+
+#cart {
+    background-color: #fff0d5;
+}
+
+#cartItems {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px auto;
+    max-width: 650px;
+}
+
+.bill {
+    background-color: white;
+    max-width: 350px;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #ccc;
+}
+
+footer {
+    background-color: #8b4513;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile view */
+
+@media (max-width: 700px) {
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    #search {
+        width: 90%;
+    }
+
+    #home h2 {
+        font-size: 25px;
+    }
 }
