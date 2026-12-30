@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html>
 <head>
+
+<script src="https://unpkg.com/typewriter-effect@latest/dist/core.js" defer></script>
+
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js" defer></script>
+
+<script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.8.1/dist/vanilla-tilt.min.js" defer></script>
+
+<script src="script.js" defer></script>
+
     <title>Campus Canteen</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
@@ -46,19 +55,21 @@
 
 <!-- FUNCTIONS -->
 
-<section id="functions">
-    <h2>JavaScript Functions</h2>
 
-    <p>Functions are reusable blocks of code.</p>
+<section id="home">
+    <div id="particles-js"></div>
 
-    <button id="functionBtn">Function Declaration</button>
-    <button id="expressionBtn">Function Expression</button>
-    <button id="arrowBtn">Arrow Function</button>
-    <button id="anonymousBtn">Anonymous Function</button>
-    <button id="iifeBtn">IIFE Function</button>
+    <div class="home-content">
+        <h2>Welcome to RGUKT Canteen!</h2>
 
-    <p id="functionResult"></p>
+        <h3 id="typingText"></h3>
+
+        <p>Interactive text and animated background</p>
+
+        <button onclick="welcome()">Welcome</button>
+    </div>
 </section>
+
 
 <!-- EVENTS -->
 
@@ -122,6 +133,8 @@
     <input type="text" id="search"
            placeholder="Search food">
 
+<h2>Interactive 3D Food Cards</h2>
+
     <div id="foodItems"></div>
 
     <h2>Shopping Cart</h2>
@@ -152,4 +165,4 @@
 </footer>
 
 </body>
-</html>
+</html>  
