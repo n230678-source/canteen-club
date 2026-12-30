@@ -583,3 +583,103 @@ document.getElementById("orderBtn").onclick = function() {
     }
 
 };
+
+/* 1. TYPEWRITER.JS */
+
+const writer = new Typewriter('#typingText', {
+    loop: true,
+    delay: 60
+});
+
+writer
+    .typeString('Order Your Favourite Food!')
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString('Fresh Food, Happy Campus!')
+    .pauseFor(1500)
+    .deleteAll()
+    .start();
+
+
+/* 2. PARTICLES.JS */
+
+particlesJS("particles-js", {
+    particles: {
+        number: {
+            value: 50
+        },
+        color: {
+            value: "#ffffff"
+        },
+        shape: {
+            type: "circle"
+        },
+        opacity: {
+            value: 0.5
+        },
+        size: {
+            value: 3
+        },
+        line_linked: {
+            enable: true,
+            distance: 150,
+            color: "#ffffff",
+            opacity: 0.4,
+            width: 1
+        },
+        move: {
+            enable: true,
+            speed: 3
+        }
+    },
+    interactivity: {
+        events: {
+            onhover: {
+                enable: true,
+                mode: "grab"
+            },
+            onclick: {
+                enable: true,
+                mode: "push"
+            }
+        },
+        modes: {
+            grab: {
+                distance: 140
+            },
+            push: {
+                particles_nb: 4
+            }
+        }
+    },
+    retina_detect: true
+});
+
+
+/* 3. VANILLA TILT.JS */
+
+function applyTilt() {
+    const cards = document.querySelectorAll(
+        '#foodItems > *:not([data-tilt-initialized])'
+    );
+
+    cards.forEach(card => {
+        VanillaTilt.init(card, {
+            max: 15,
+            speed: 400,
+            glare: true,
+            "max-glare": 0.3
+        });
+
+        card.setAttribute('data-tilt-initialized', 'true');
+    });
+}
+
+// Apply tilt to existing and newly added food cards
+applyTilt();
+
+const observer = new MutationObserver(applyTilt);
+
+observer.observe(document.getElementById('foodItems'), {
+    childList: true
+});
